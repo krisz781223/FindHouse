@@ -183365,101 +183365,6 @@
  },
  "runs": [
   {
-   "date": "2026-10-23",
-   "report": {
-    "Göd": {
-     "pages": 9,
-     "failed": [],
-     "cards": 162
-    },
-    "Veresegyház": {
-     "pages": 10,
-     "failed": [],
-     "cards": 197
-    },
-    "Pomáz": {
-     "pages": 5,
-     "failed": [],
-     "cards": 95
-    },
-    "Szentendre": {
-     "pages": 15,
-     "failed": [],
-     "cards": 300
-    },
-    "Fót": {
-     "pages": 11,
-     "failed": [],
-     "cards": 214
-    },
-    "Csömör": {
-     "pages": 6,
-     "failed": [],
-     "cards": 113
-    },
-    "XIV. kerület": {
-     "pages": 6,
-     "failed": [],
-     "cards": 101
-    },
-    "XV. kerület": {
-     "pages": 14,
-     "failed": [],
-     "cards": 266
-    },
-    "XVI. kerület": {
-     "pages": 28,
-     "failed": [],
-     "cards": 559
-    },
-    "II. kerület": {
-     "pages": 20,
-     "failed": [],
-     "cards": 398
-    },
-    "XII. kerület": {
-     "pages": 6,
-     "failed": [],
-     "cards": 103
-    },
-    "III. kerület": {
-     "pages": 16,
-     "failed": [],
-     "cards": 306
-    },
-    "X. kerület": {
-     "pages": 5,
-     "failed": [],
-     "cards": 97
-    },
-    "XXI. kerület": {
-     "pages": 15,
-     "failed": [],
-     "cards": 282
-    },
-    "XI. kerület": {
-     "pages": 7,
-     "failed": [],
-     "cards": 128
-    },
-    "IV. kerület": {
-     "pages": 6,
-     "failed": [],
-     "cards": 104
-    },
-    "XIX. kerület": {
-     "pages": 12,
-     "failed": [],
-     "cards": 225
-    },
-    "XX. kerület": {
-     "pages": 27,
-     "failed": [],
-     "cards": 535
-    }
-   }
-  },
-  {
    "date": "2026-10-24",
    "report": {
     "Göd": {
@@ -188876,6 +188781,101 @@
   },
   {
    "date": "2026-12-07",
+   "report": {
+    "Göd": {
+     "pages": 7,
+     "failed": [],
+     "cards": 126
+    },
+    "Veresegyház": {
+     "pages": 9,
+     "failed": [],
+     "cards": 170
+    },
+    "Pomáz": {
+     "pages": 5,
+     "failed": [],
+     "cards": 94
+    },
+    "Szentendre": {
+     "pages": 16,
+     "failed": [],
+     "cards": 306
+    },
+    "Fót": {
+     "pages": 11,
+     "failed": [],
+     "cards": 209
+    },
+    "Csömör": {
+     "pages": 7,
+     "failed": [],
+     "cards": 126
+    },
+    "XIV. kerület": {
+     "pages": 6,
+     "failed": [],
+     "cards": 117
+    },
+    "XV. kerület": {
+     "pages": 15,
+     "failed": [],
+     "cards": 291
+    },
+    "XVI. kerület": {
+     "pages": 30,
+     "failed": [],
+     "cards": 585
+    },
+    "II. kerület": {
+     "pages": 23,
+     "failed": [],
+     "cards": 442
+    },
+    "XII. kerület": {
+     "pages": 5,
+     "failed": [],
+     "cards": 96
+    },
+    "III. kerület": {
+     "pages": 17,
+     "failed": [],
+     "cards": 325
+    },
+    "X. kerület": {
+     "pages": 5,
+     "failed": [],
+     "cards": 84
+    },
+    "XXI. kerület": {
+     "pages": 11,
+     "failed": [],
+     "cards": 218
+    },
+    "XI. kerület": {
+     "pages": 6,
+     "failed": [],
+     "cards": 118
+    },
+    "IV. kerület": {
+     "pages": 7,
+     "failed": [],
+     "cards": 132
+    },
+    "XIX. kerület": {
+     "pages": 11,
+     "failed": [],
+     "cards": 207
+    },
+    "XX. kerület": {
+     "pages": 24,
+     "failed": [],
+     "cards": 468
+    }
+   }
+  },
+  {
+   "date": "2026-12-08",
    "report": {
     "Göd": {
      "pages": 7,
