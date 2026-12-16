@@ -1047,7 +1047,7 @@
    "id": "h10807749",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-god/h10807749",
    "area": "Göd",
-   "price": 94.0,
+   "price": 84.9,
    "rooms": "5",
    "m2": 156,
    "telek": 586,
@@ -1064,6 +1064,10 @@
     [
      "2026-10-23",
      94.0
+    ],
+    [
+     "2026-12-16",
+     84.9
     ]
    ],
    "seed": true,
@@ -2562,7 +2566,7 @@
    "note": "Kiemelt ajánlat, kizárólag nálunk! Veresegyház nyugalom szigetén, erdő közvetlen",
    "first_seen": "2026-09-26",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-09-26",
@@ -4671,7 +4675,7 @@
    "note": "Szentendre frekventált részén HÉV KÖZELI 160 nm-es, 3 szobás családi ház, 350 nm telekkel a",
    "first_seen": "2026-09-26",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-09-26",
@@ -6638,7 +6642,7 @@
    "note": "Az ingatlan bemutató videóanyaggal rendelkezik, kérésére szívesen elküldöm a linket",
    "first_seen": "2026-09-26",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-09-26",
@@ -8507,12 +8511,12 @@
    "id": "h10842600",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10842600",
    "area": "XVI. kerület",
-   "price": 74.9,
+   "price": 69.9,
    "rooms": "1+1",
    "m2": 45,
    "telek": 700,
    "year": 1952,
-   "note": "Saját kert | Ómátyásföld | Bővíthető otthon Van az a hely, ahol reggel nem a forgalom",
+   "note": "Saját kert | Ómátyásföld | Bővíthető otthon. Van az a hely, ahol reggel nem a forgalom",
    "first_seen": "2026-09-26",
    "last_seen": "2026-12-16",
    "active": true,
@@ -8524,6 +8528,10 @@
     [
      "2026-10-02",
      74.9
+    ],
+    [
+     "2026-12-16",
+     69.9
     ]
    ],
    "seed": true,
@@ -10268,7 +10276,7 @@
    "note": "***Kizárólag az OTP Ingatlanpont kínálatában!*** II. KERÜLETI CSALÁDI HÁZ ELADÓ!",
    "first_seen": "2026-09-26",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-09-26",
@@ -12128,7 +12136,7 @@
    "note": "Csömörön továbbépíthető családi ház projekt, véglegessé vált engedéllyel 804 m²-es",
    "first_seen": "2026-09-26",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-09-26",
@@ -14860,7 +14868,7 @@
    "note": "Többfunkciós ingatlan Csepel-Királyerdőn Felújításra váró ház hatalmas potenciállal",
    "first_seen": "2026-10-01",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-01",
@@ -16602,7 +16610,7 @@
    "area": "Göd",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -16919,7 +16927,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-god/h10787216": {
-   "price": 94.0,
+   "price": 84.9,
    "rooms": "5",
    "m2": 156,
    "telek": 586,
@@ -16939,6 +16947,10 @@
     [
      "2026-10-23",
      94.0
+    ],
+    [
+     "2026-12-16",
+     84.9
     ]
    ],
    "detail": {
@@ -17522,7 +17534,7 @@
    "area": "Göd",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -18514,7 +18526,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -18779,8 +18791,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10924651",
    "area": "Veresegyház",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -18790,7 +18802,8 @@
    "relisted": [
     "2026-11-16",
     "2026-12-04",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10923887": {
@@ -18825,7 +18838,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -18885,7 +18898,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -18948,7 +18961,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -22178,7 +22191,7 @@
    "area": "Pomáz",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -22670,7 +22683,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -23146,7 +23159,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -23946,7 +23959,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -24058,7 +24071,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -25186,7 +25199,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10838316": {
-   "price": 736.62,
+   "price": 736.16,
    "rooms": "4",
    "m2": 311,
    "telek": 384,
@@ -25290,6 +25303,10 @@
     [
      "2026-12-14",
      736.62
+    ],
+    [
+     "2026-12-16",
+     736.16
     ]
    ]
   },
@@ -26173,7 +26190,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -27185,7 +27202,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -27581,7 +27598,7 @@
    "area": "Fót",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -27748,7 +27765,7 @@
    "area": "Fót",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -28036,7 +28053,7 @@
    "area": "Fót",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -28056,7 +28073,7 @@
    "area": "Fót",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -28076,7 +28093,7 @@
    "area": "Fót",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -28096,7 +28113,7 @@
    "area": "Fót",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -28116,7 +28133,7 @@
    "area": "Fót",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -28236,7 +28253,7 @@
    "area": "Fót",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -30538,7 +30555,7 @@
    "area": "Csömör",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -33026,7 +33043,7 @@
    "area": "XIV. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -33433,7 +33450,7 @@
    "area": "XIV. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -34557,7 +34574,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -34809,8 +34826,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10934478",
    "area": "XV. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -34819,7 +34836,8 @@
    ],
    "relisted": [
     "2026-10-19",
-    "2026-11-11"
+    "2026-11-11",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10933670": {
@@ -34843,7 +34861,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10932755": {
-   "price": 42.9,
+   "price": 44.9,
    "rooms": "1",
    "m2": 41,
    "telek": 50,
@@ -34863,6 +34881,10 @@
     [
      "2026-11-27",
      42.9
+    ],
+    [
+     "2026-12-16",
+     44.9
     ]
    ],
    "detail": {
@@ -35022,7 +35044,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -35646,8 +35668,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10912305",
    "area": "XV. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -35660,7 +35682,8 @@
     "2026-10-27",
     "2026-11-07",
     "2026-11-23",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ],
    "detail": {
     "condition": null,
@@ -36024,7 +36047,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -36212,7 +36235,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -36994,7 +37017,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -37534,7 +37557,7 @@
    }
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10853824": {
-   "price": 160.0,
+   "price": 150.0,
    "rooms": "8",
    "m2": 494,
    "telek": 431,
@@ -37550,6 +37573,10 @@
     [
      "2026-10-02",
      160.0
+    ],
+    [
+     "2026-12-16",
+     150.0
     ]
    ]
   },
@@ -42047,8 +42074,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10932628",
    "area": "XVI. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -42061,7 +42088,8 @@
     "2026-11-01",
     "2026-11-05",
     "2026-11-18",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10932311": {
@@ -42184,7 +42212,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -42950,8 +42978,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10911380",
    "area": "XVI. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -42963,7 +42991,8 @@
     "2026-10-08",
     "2026-10-15",
     "2026-10-27",
-    "2026-11-02"
+    "2026-11-02",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10911343": {
@@ -43251,7 +43280,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10903781": {
-   "price": 119.9,
+   "price": 112.9,
    "rooms": "3",
    "m2": 89,
    "telek": 758,
@@ -43267,6 +43296,10 @@
     [
      "2026-10-02",
      119.9
+    ],
+    [
+     "2026-12-16",
+     112.9
     ]
    ]
   },
@@ -45483,7 +45516,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -46742,7 +46775,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -47249,7 +47282,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10750955": {
-   "price": 109.9,
+   "price": 104.9,
    "rooms": "4",
    "m2": 100,
    "telek": 1122,
@@ -47265,6 +47298,10 @@
     [
      "2026-10-02",
      109.9
+    ],
+    [
+     "2026-12-16",
+     104.9
     ]
    ],
    "detail": {
@@ -49500,7 +49537,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10536500": {
-   "price": 147.9,
+   "price": 139.9,
    "rooms": "8+1",
    "m2": 260,
    "telek": 1090,
@@ -49516,6 +49553,10 @@
     [
      "2026-10-02",
      147.9
+    ],
+    [
+     "2026-12-16",
+     139.9
     ]
    ]
   },
@@ -50564,7 +50605,7 @@
    "m2": 160,
    "telek": 1087,
    "year": 1970,
-   "note": "XVI. kerület központjában, kivételes adottságú, 1087 m2-es telken elhelyezkedő, két",
+   "note": "XVI. kerület központjában, kivételes adottságú, 1087 m²-es telken elhelyezkedő",
    "id": "h10249569",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10249569",
    "area": "XVI. kerület",
@@ -50899,7 +50940,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10412495": {
-   "price": 299.0,
+   "price": 280.0,
    "rooms": "4",
    "m2": 232,
    "telek": 742,
@@ -50915,6 +50956,10 @@
     [
      "2026-10-02",
      299.0
+    ],
+    [
+     "2026-12-16",
+     280.0
     ]
    ]
   },
@@ -51123,7 +51168,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10671634": {
-   "price": 1048.8,
+   "price": 1094.8,
    "rooms": "9",
    "m2": 640,
    "telek": 1115,
@@ -51207,6 +51252,10 @@
     [
      "2026-12-09",
      1048.8
+    ],
+    [
+     "2026-12-16",
+     1094.8
     ]
    ]
   },
@@ -51294,7 +51343,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10718745": {
-   "price": 299.0,
+   "price": 280.0,
    "rooms": "4",
    "m2": 231,
    "telek": 742,
@@ -51310,6 +51359,10 @@
     [
      "2026-10-02",
      299.0
+    ],
+    [
+     "2026-12-16",
+     280.0
     ]
    ]
   },
@@ -51749,7 +51802,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10947651": {
-   "price": 360.0,
+   "price": 330.0,
    "rooms": "7",
    "m2": 330,
    "telek": 603,
@@ -51765,6 +51818,10 @@
     [
      "2026-10-02",
      360.0
+    ],
+    [
+     "2026-12-16",
+     330.0
     ]
    ]
   },
@@ -52373,8 +52430,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10920383",
    "area": "II. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -52385,7 +52442,8 @@
     "2026-10-08",
     "2026-10-25",
     "2026-11-02",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10917664": {
@@ -53466,12 +53524,12 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10886247": {
-   "price": 400.0,
+   "price": 330.0,
    "rooms": "8",
    "m2": 330,
    "telek": 603,
    "year": 2025,
-   "note": "EGYEDÜLÁLLÓAN TÁGAS CSALÁDI OTTHON, MAGAS MINŐSÉGBEN, IGÉNYESEN KIVITELEZVE , AMIT MÉG",
+   "note": "ÉVVÉGI, KARÁCSONYI AKCIÓ!EGYEDÜLÁLLÓAN TÁGAS CSALÁDI OTTHON, MAGAS MINŐSÉGBEN",
    "id": "h10886247",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10886247",
    "area": "II. kerület",
@@ -53482,6 +53540,10 @@
     [
      "2026-10-02",
      400.0
+    ],
+    [
+     "2026-12-16",
+     330.0
     ]
    ]
   },
@@ -53704,8 +53766,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10877227",
    "area": "II. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-11-26",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -53720,7 +53782,8 @@
     "2026-10-25",
     "2026-10-28",
     "2026-11-09",
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10876431": {
@@ -54000,7 +54063,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -54365,8 +54428,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10853757",
    "area": "II. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -54380,6 +54443,9 @@
      "2026-10-29",
      849.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10853341": {
@@ -55296,13 +55362,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10824876",
    "area": "II. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
      169.9
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10820864": {
@@ -55881,12 +55950,12 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10782033": {
-   "price": 299.0,
+   "price": 280.0,
    "rooms": "4",
    "m2": 231,
    "telek": 742,
    "year": 2025,
-   "note": "II. kerület Hidegkúti részén, a Klebelsberg Kultúrkúria vonzáskörzetében, csendes",
+   "note": "ÉVVÉGI, KARÁCSONYI AKCIÓS ÁR!ÍME EGY HÁZ, AMIT A MAGAS MINŐSÉG, IGÉNYES KIVITELEZÉS ÉS",
    "id": "h10782033",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10782033",
    "area": "II. kerület",
@@ -55897,6 +55966,10 @@
     [
      "2026-10-02",
      299.0
+    ],
+    [
+     "2026-12-16",
+     280.0
     ]
    ]
   },
@@ -56265,7 +56338,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10746658": {
-   "price": 299.0,
+   "price": 280.0,
    "rooms": "5",
    "m2": 231,
    "telek": 742,
@@ -56281,6 +56354,10 @@
     [
      "2026-10-02",
      299.0
+    ],
+    [
+     "2026-12-16",
+     280.0
     ]
    ],
    "relisted": [
@@ -56939,7 +57016,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -56982,7 +57059,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -58888,7 +58965,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10189991": {
-   "price": 386.726,
+   "price": 386.484,
    "rooms": "9",
    "m2": 280,
    "telek": 976,
@@ -58992,6 +59069,10 @@
     [
      "2026-12-14",
      386.726
+    ],
+    [
+     "2026-12-16",
+     386.484
     ]
    ]
   },
@@ -59572,7 +59653,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h9955504": {
-   "price": 1141.761,
+   "price": 1141.048,
    "rooms": "1",
    "m2": 860,
    "telek": 860,
@@ -59676,6 +59757,10 @@
     [
      "2026-12-14",
      1141.761
+    ],
+    [
+     "2026-12-16",
+     1141.048
     ]
    ]
   },
@@ -59720,7 +59805,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h9927063": {
-   "price": 250.451,
+   "price": 250.294,
    "rooms": "6",
    "m2": 268,
    "telek": 1145,
@@ -59824,6 +59909,10 @@
     [
      "2026-12-14",
      250.451
+    ],
+    [
+     "2026-12-16",
+     250.294
     ]
    ]
   },
@@ -60016,7 +60105,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h9661657": {
-   "price": 1767.888,
+   "price": 1766.784,
    "rooms": "12",
    "m2": 913,
    "telek": 2145,
@@ -60120,6 +60209,10 @@
     [
      "2026-12-14",
      1767.888
+    ],
+    [
+     "2026-12-16",
+     1766.784
     ]
    ]
   },
@@ -60144,7 +60237,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h9515383": {
-   "price": 2578.17,
+   "price": 2576.56,
    "rooms": "5",
    "m2": 626,
    "telek": 1296,
@@ -60248,6 +60341,10 @@
     [
      "2026-12-14",
      2578.17
+    ],
+    [
+     "2026-12-16",
+     2576.56
     ]
    ]
   },
@@ -60617,7 +60714,7 @@
    "area": "XII. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -61950,13 +62047,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xii-kerulet/h10677210",
    "area": "XII. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
      960.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xii-kerulet/h10660219": {
@@ -63030,8 +63130,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10945857",
    "area": "III. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -63044,7 +63144,8 @@
     "2026-11-02",
     "2026-11-11",
     "2026-11-16",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10945030": {
@@ -63359,7 +63460,7 @@
    "area": "III. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -63591,7 +63692,7 @@
    "area": "III. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -64681,7 +64782,7 @@
    "area": "III. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -66805,7 +66906,7 @@
    "area": "III. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -68207,7 +68308,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10177313": {
-   "price": 552.465,
+   "price": 552.12,
    "rooms": "4",
    "m2": 295,
    "telek": 1056,
@@ -68311,6 +68412,10 @@
     [
      "2026-12-14",
      552.465
+    ],
+    [
+     "2026-12-16",
+     552.12
     ]
    ]
   },
@@ -68583,7 +68688,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h9533533": {
-   "price": 368.31,
+   "price": 368.08,
    "rooms": "7",
    "m2": 1200,
    "telek": 1200,
@@ -68615,6 +68720,10 @@
     [
      "2026-12-14",
      368.31
+    ],
+    [
+     "2026-12-16",
+     368.08
     ]
    ]
   },
@@ -68898,7 +69007,7 @@
    "area": "X. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -69281,7 +69390,7 @@
    "area": "X. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -70508,8 +70617,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h10948247",
    "area": "XXI. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
@@ -70526,7 +70635,8 @@
    ],
    "relisted": [
     "2026-10-05",
-    "2026-10-25"
+    "2026-10-25",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h10944162": {
@@ -74604,13 +74714,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h10712950",
    "area": "XXI. kerület",
    "first_seen": "2026-10-02",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-02",
      189.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h10710553": {
@@ -75036,7 +75149,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-10-02",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-02",
@@ -78731,7 +78844,7 @@
    "area": "Göd",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-03",
@@ -78777,8 +78890,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10951895",
    "area": "Veresegyház",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-03",
@@ -78794,7 +78907,8 @@
     ]
    ],
    "relisted": [
-    "2026-10-19"
+    "2026-10-19",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10953924": {
@@ -79095,8 +79209,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10779085",
    "area": "Veresegyház",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-03",
@@ -79105,7 +79219,8 @@
    ],
    "relisted": [
     "2026-10-12",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-pomaz/h10950138": {
@@ -79315,8 +79430,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10950140",
    "area": "Szentendre",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-03",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-03",
@@ -79326,6 +79441,9 @@
      "2026-11-27",
      299.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10950058": {
@@ -79388,7 +79506,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-03",
@@ -79587,8 +79705,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xiv-kerulet/h10945850",
    "area": "XIV. kerület",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-03",
@@ -79598,7 +79716,8 @@
    "relisted": [
     "2026-10-23",
     "2026-11-18",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xiv-kerulet/h10873448": {
@@ -79914,7 +80033,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-03",
@@ -80144,7 +80263,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-03",
@@ -80220,7 +80339,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-03",
@@ -80719,7 +80838,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-03",
@@ -81016,8 +81135,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10930336",
    "area": "III. kerület",
    "first_seen": "2026-10-03",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-03",
@@ -81031,7 +81150,8 @@
     "2026-11-05",
     "2026-11-13",
     "2026-11-18",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10926075": {
@@ -81046,7 +81166,7 @@
    "area": "III. kerület",
    "first_seen": "2026-10-03",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-03",
@@ -82371,7 +82491,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-05",
@@ -82962,7 +83082,7 @@
    "area": "III. kerület",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-05",
@@ -82984,8 +83104,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-x-kerulet/h10954870",
    "area": "X. kerület",
    "first_seen": "2026-10-05",
-   "last_seen": "2026-11-12",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-05",
@@ -82994,7 +83114,8 @@
    ],
    "relisted": [
     "2026-10-23",
-    "2026-11-09"
+    "2026-11-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-x-kerulet/h10954787": {
@@ -83009,7 +83130,7 @@
    "area": "X. kerület",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-05",
@@ -83114,7 +83235,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-05",
@@ -83150,7 +83271,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-10-05",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-05",
@@ -83661,8 +83782,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-csomor/h10903795",
    "area": "Csömör",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-07",
@@ -83673,7 +83794,8 @@
     "2026-10-12",
     "2026-10-29",
     "2026-11-07",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xiv-kerulet/h10870870": {
@@ -83932,8 +84054,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10891645",
    "area": "XV. kerület",
    "first_seen": "2026-10-07",
-   "last_seen": "2026-12-03",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-07",
@@ -83950,7 +84072,8 @@
    },
    "relisted": [
     "2026-11-01",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10957172": {
@@ -84722,7 +84845,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-10-07",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-07",
@@ -84942,7 +85065,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-08",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-08",
@@ -85546,7 +85669,7 @@
    "area": "III. kerület",
    "first_seen": "2026-10-08",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-08",
@@ -85572,7 +85695,7 @@
    "area": "III. kerület",
    "first_seen": "2026-10-08",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-08",
@@ -86869,8 +86992,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h10873158",
    "area": "IV. kerület",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-11",
@@ -86881,7 +87004,8 @@
     "2026-10-27",
     "2026-11-01",
     "2026-11-13",
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h10870128": {
@@ -87337,7 +87461,7 @@
    "area": "IV. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -117162,7 +117286,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -117442,7 +117566,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -117970,7 +118094,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -118098,7 +118222,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -118370,7 +118494,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -118509,8 +118633,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10901857",
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-03",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-11",
@@ -118522,7 +118646,8 @@
     "2026-11-05",
     "2026-11-09",
     "2026-11-16",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10901622": {
@@ -118742,8 +118867,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10892080",
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-03",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-11",
@@ -118757,7 +118882,10 @@
     "zartkert": false,
     "v": 2,
     "fetched": "2026-11-26"
-   }
+   },
+   "relisted": [
+    "2026-12-16"
+   ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10890025": {
    "price": 119.0,
@@ -119096,8 +119224,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10873251",
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-11",
@@ -119109,7 +119237,8 @@
     "2026-11-01",
     "2026-11-05",
     "2026-11-16",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10873201": {
@@ -119123,8 +119252,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10873201",
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-11",
@@ -119134,7 +119263,8 @@
    "relisted": [
     "2026-10-27",
     "2026-11-02",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10873139": {
@@ -119350,7 +119480,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -119479,8 +119609,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10846940",
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-11",
@@ -119501,7 +119631,8 @@
    },
    "relisted": [
     "2026-10-15",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10846715": {
@@ -119783,7 +119914,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -120409,7 +120540,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -120532,7 +120663,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -120772,7 +120903,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -121020,7 +121151,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -121453,7 +121584,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -121540,7 +121671,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -122096,7 +122227,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -122876,7 +123007,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -124079,7 +124210,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -124388,7 +124519,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -124855,7 +124986,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -125821,7 +125952,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -126723,13 +126854,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10908894",
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-03",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-11",
      119.9
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10907382": {
@@ -126976,7 +127110,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -127039,7 +127173,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -127827,7 +127961,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -128869,8 +129003,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10874013",
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-11",
@@ -128889,7 +129023,8 @@
     "2026-11-11",
     "2026-11-16",
     "2026-11-23",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10874007": {
@@ -128969,7 +129104,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -129132,8 +129267,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10873122",
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-11",
@@ -129151,7 +129286,8 @@
    "relisted": [
     "2026-10-25",
     "2026-10-29",
-    "2026-11-11"
+    "2026-11-11",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10872615": {
@@ -129721,7 +129857,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -129927,7 +130063,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -129961,7 +130097,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -130621,7 +130757,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -130649,7 +130785,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -131136,7 +131272,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -132237,7 +132373,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -134256,7 +134392,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -134324,7 +134460,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-11",
@@ -136013,7 +136149,7 @@
    "area": "Göd",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -136040,7 +136176,7 @@
    "area": "Göd",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -136086,7 +136222,7 @@
    "area": "Göd",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -136171,7 +136307,7 @@
    "area": "Göd",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -136198,7 +136334,7 @@
    "area": "Göd",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -136287,7 +136423,7 @@
    "area": "Göd",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -136364,7 +136500,7 @@
    "area": "Göd",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -136457,7 +136593,7 @@
    "area": "Göd",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -136936,7 +137072,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -137083,7 +137219,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -137168,7 +137304,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -137374,7 +137510,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -137426,8 +137562,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10962847",
    "area": "Szentendre",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -137436,7 +137572,8 @@
    ],
    "relisted": [
     "2026-11-02",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10962845": {
@@ -137450,8 +137587,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10962845",
    "area": "Szentendre",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -137464,7 +137601,8 @@
    ],
    "relisted": [
     "2026-10-25",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10962844": {
@@ -137479,7 +137617,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -137611,7 +137749,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -137786,7 +137924,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -137869,7 +138007,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -137989,7 +138127,7 @@
    "area": "Fót",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138015,7 +138153,7 @@
    "area": "Fót",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138061,7 +138199,7 @@
    "area": "Fót",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138088,7 +138226,7 @@
    "area": "Fót",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138114,7 +138252,7 @@
    "area": "Csömör",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138175,7 +138313,7 @@
    "area": "Csömör",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138730,7 +138868,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138756,8 +138894,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10963512",
    "area": "XVI. kerület",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -138775,7 +138913,8 @@
    "relisted": [
     "2026-10-19",
     "2026-10-27",
-    "2026-11-01"
+    "2026-11-01",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10963457": {
@@ -138790,7 +138929,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138817,7 +138956,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138843,8 +138982,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962894",
    "area": "XVI. kerület",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -138863,7 +139002,8 @@
     "2026-10-19",
     "2026-10-27",
     "2026-11-01",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962885": {
@@ -138878,7 +139018,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -138951,8 +139091,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962652",
    "area": "XVI. kerület",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -138963,7 +139103,8 @@
     "2026-10-19",
     "2026-10-28",
     "2026-11-07",
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962574": {
@@ -139059,8 +139200,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962042",
    "area": "XVI. kerület",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -139070,7 +139211,8 @@
    "relisted": [
     "2026-10-19",
     "2026-10-28",
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10961970": {
@@ -139400,7 +139542,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -139431,7 +139573,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -139477,7 +139619,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -139508,7 +139650,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -139642,7 +139784,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -139809,8 +139951,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xii-kerulet/h10962658",
    "area": "XII. kerület",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -139822,7 +139964,8 @@
     "2026-10-28",
     "2026-11-02",
     "2026-11-16",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xii-kerulet/h10962630": {
@@ -139949,8 +140092,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xii-kerulet/h10961934",
    "area": "XII. kerület",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -139962,7 +140105,8 @@
     "2026-10-28",
     "2026-11-02",
     "2026-11-16",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10963571": {
@@ -141773,7 +141917,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -141800,7 +141944,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -141830,8 +141974,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10952093",
    "area": "XX. kerület",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -141848,7 +141992,8 @@
    },
    "relisted": [
     "2026-11-09",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10949474": {
@@ -141862,8 +142007,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10949474",
    "area": "XX. kerület",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -141884,7 +142029,8 @@
     "2026-11-05",
     "2026-11-11",
     "2026-11-23",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10947876": {
@@ -141933,7 +142079,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -142014,7 +142160,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -142075,7 +142221,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-12",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-12",
@@ -142340,8 +142486,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10852659",
    "area": "XX. kerület",
    "first_seen": "2026-10-12",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-12",
@@ -142362,7 +142508,8 @@
     "2026-11-05",
     "2026-11-09",
     "2026-11-18",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10816620": {
@@ -142542,8 +142689,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-god/h10968262",
    "area": "Göd",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -142555,7 +142702,8 @@
     "2026-11-02",
     "2026-11-07",
     "2026-11-11",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-god/h10968211": {
@@ -142635,8 +142783,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-god/h10967284",
    "area": "Göd",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -142647,7 +142795,8 @@
     "2026-10-23",
     "2026-11-02",
     "2026-11-11",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-god/h10967260": {
@@ -143190,8 +143339,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10968244",
    "area": "Veresegyház",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -143211,7 +143360,8 @@
     "2026-10-29",
     "2026-11-05",
     "2026-11-11",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10968215": {
@@ -143226,7 +143376,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-10-15",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-15",
@@ -143252,7 +143402,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-10-15",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-15",
@@ -143278,8 +143428,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10967266",
    "area": "Veresegyház",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -143299,7 +143449,8 @@
     "2026-10-29",
     "2026-11-05",
     "2026-11-11",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10965425": {
@@ -143502,8 +143653,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10962704",
    "area": "Veresegyház",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -143514,7 +143665,8 @@
     "2026-10-29",
     "2026-11-18",
     "2026-12-04",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10962615": {
@@ -143601,8 +143753,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10962023",
    "area": "Veresegyház",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -143614,7 +143766,8 @@
     "2026-11-09",
     "2026-11-23",
     "2026-12-04",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10961969": {
@@ -143773,7 +143926,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-15",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-15",
@@ -143824,7 +143977,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-15",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-15",
@@ -144166,8 +144319,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-csomor/h10968240",
    "area": "Csömör",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -144183,7 +144336,8 @@
     "2026-11-07",
     "2026-11-13",
     "2026-11-18",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-csomor/h10967970": {
@@ -144304,8 +144458,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-csomor/h10967262",
    "area": "Csömör",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -144321,7 +144475,8 @@
     "2026-11-07",
     "2026-11-13",
     "2026-11-18",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-csomor/h10966339": {
@@ -145265,8 +145420,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962620",
    "area": "XVI. kerület",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -145277,7 +145432,8 @@
     "2026-10-23",
     "2026-11-07",
     "2026-11-13",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962563": {
@@ -145324,8 +145480,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962035",
    "area": "XVI. kerület",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -145335,7 +145491,8 @@
    "relisted": [
     "2026-10-23",
     "2026-11-13",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962010": {
@@ -145689,8 +145846,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10966485",
    "area": "II. kerület",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -145702,7 +145859,8 @@
     "2026-11-02",
     "2026-11-07",
     "2026-11-18",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10966205": {
@@ -145771,8 +145929,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10965482",
    "area": "II. kerület",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -145784,7 +145942,8 @@
     "2026-11-02",
     "2026-11-07",
     "2026-11-18",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10965180": {
@@ -146275,8 +146434,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10966436",
    "area": "III. kerület",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -146286,7 +146445,8 @@
    "relisted": [
     "2026-10-25",
     "2026-11-16",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10966206": {
@@ -146320,8 +146480,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10965509",
    "area": "III. kerület",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -146331,7 +146491,8 @@
    "relisted": [
     "2026-10-25",
     "2026-11-16",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10964908": {
@@ -146660,8 +146821,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h10894282",
    "area": "XXI. kerület",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -146672,7 +146833,8 @@
     "2026-10-28",
     "2026-11-11",
     "2026-11-23",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xi-kerulet/h10965422": {
@@ -147415,8 +147577,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10922250",
    "area": "XIX. kerület",
    "first_seen": "2026-10-15",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-15",
@@ -147428,7 +147590,8 @@
     "2026-11-01",
     "2026-11-11",
     "2026-11-23",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10920874": {
@@ -147443,7 +147606,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-15",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-15",
@@ -147888,7 +148051,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-15",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-15",
@@ -148191,7 +148354,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-15",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-15",
@@ -148390,7 +148553,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-15",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-15",
@@ -148465,7 +148628,7 @@
    "area": "Göd",
    "first_seen": "2026-10-19",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-19",
@@ -148492,7 +148655,7 @@
    "area": "Göd",
    "first_seen": "2026-10-19",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-19",
@@ -148925,8 +149088,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10962675",
    "area": "Szentendre",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-19",
@@ -148938,7 +149101,8 @@
     "2026-10-28",
     "2026-11-07",
     "2026-11-16",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10962098": {
@@ -148952,8 +149116,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10962098",
    "area": "Szentendre",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-19",
@@ -148965,7 +149129,8 @@
     "2026-10-28",
     "2026-11-07",
     "2026-11-16",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-fot/h10972025": {
@@ -149151,13 +149316,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-csomor/h10970024",
    "area": "Csömör",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-19",
      268.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-csomor/h10969517": {
@@ -150043,7 +150211,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-19",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-19",
@@ -150093,7 +150261,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-19",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-19",
@@ -151088,7 +151256,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-19",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-19",
@@ -151494,7 +151662,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-19",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-19",
@@ -151775,7 +151943,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -151800,7 +151968,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -151917,8 +152085,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-pomaz/h10965526",
    "area": "Pomáz",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-11-26",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-23",
@@ -151928,7 +152096,8 @@
    "relisted": [
     "2026-10-29",
     "2026-11-16",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10977283": {
@@ -151967,7 +152136,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -152042,8 +152211,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10964966",
    "area": "Szentendre",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-23",
@@ -152054,7 +152223,8 @@
     "2026-10-28",
     "2026-11-07",
     "2026-11-13",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10963925": {
@@ -152068,8 +152238,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10963925",
    "area": "Szentendre",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-23",
@@ -152080,7 +152250,8 @@
     "2026-10-28",
     "2026-11-09",
     "2026-11-13",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-fot/h10977391": {
@@ -153278,7 +153449,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10976680": {
-   "price": 104.0,
+   "price": 102.9,
    "rooms": "2",
    "m2": 64,
    "telek": 450,
@@ -153294,6 +153465,10 @@
     [
      "2026-10-23",
      104.0
+    ],
+    [
+     "2026-12-16",
+     102.9
     ]
    ],
    "detail": {
@@ -153642,7 +153817,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -153666,7 +153841,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -153690,7 +153865,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -153741,7 +153916,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -153793,8 +153968,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962698",
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-23",
@@ -153805,7 +153980,8 @@
     "2026-10-28",
     "2026-11-07",
     "2026-11-13",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962612": {
@@ -153819,8 +153995,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962612",
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-23",
@@ -153830,7 +154006,8 @@
    "relisted": [
     "2026-10-27",
     "2026-11-01",
-    "2026-11-11"
+    "2026-11-11",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962571": {
@@ -153845,7 +154022,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -153871,7 +154048,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -153896,8 +154073,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962003",
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-23",
@@ -153908,7 +154085,8 @@
     "2026-10-28",
     "2026-11-07",
     "2026-11-13",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10961982": {
@@ -153922,8 +154100,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10961982",
    "area": "XVI. kerület",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-23",
@@ -153933,7 +154111,8 @@
    "relisted": [
     "2026-10-27",
     "2026-11-01",
-    "2026-11-11"
+    "2026-11-11",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10718759": {
@@ -154733,7 +154912,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -154764,8 +154943,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h10970697",
    "area": "XXI. kerület",
    "first_seen": "2026-10-23",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-23",
@@ -154784,7 +154963,8 @@
     "2026-10-27",
     "2026-11-02",
     "2026-11-07",
-    "2026-11-11"
+    "2026-11-11",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h10975028": {
@@ -154892,7 +155072,7 @@
    "area": "IV. kerület",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -155211,7 +155391,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-23",
@@ -155642,8 +155822,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10962562",
    "area": "XVI. kerület",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-25",
@@ -155655,7 +155835,8 @@
     "2026-11-07",
     "2026-11-11",
     "2026-11-23",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10961946": {
@@ -155669,8 +155850,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10961946",
    "area": "XVI. kerület",
    "first_seen": "2026-10-25",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-25",
@@ -155681,7 +155862,8 @@
     "2026-11-01",
     "2026-11-11",
     "2026-11-23",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h10978231": {
@@ -155796,7 +155978,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-25",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-25",
@@ -155836,7 +156018,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-25",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-25",
@@ -156107,7 +156289,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-27",
@@ -156132,7 +156314,7 @@
    "area": "Szentendre",
    "first_seen": "2026-10-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-27",
@@ -156157,8 +156339,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-fot/h10978562",
    "area": "Fót",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-27",
@@ -156168,7 +156350,8 @@
    "relisted": [
     "2026-10-29",
     "2026-11-05",
-    "2026-11-11"
+    "2026-11-11",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-fot/h10962646": {
@@ -156182,8 +156365,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-fot/h10962646",
    "area": "Fót",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-27",
@@ -156200,12 +156383,13 @@
     "telek": null,
     "zartkert": false,
     "v": 2,
-    "fetched": "2026-10-27"
+    "fetched": "2026-12-16"
    },
    "relisted": [
     "2026-10-29",
     "2026-11-02",
-    "2026-11-16"
+    "2026-11-16",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-fot/h10962074": {
@@ -156219,8 +156403,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-fot/h10962074",
    "area": "Fót",
    "first_seen": "2026-10-27",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-27",
@@ -156237,13 +156421,14 @@
     "telek": null,
     "zartkert": false,
     "v": 2,
-    "fetched": "2026-10-27"
+    "fetched": "2026-12-16"
    },
    "relisted": [
     "2026-10-29",
     "2026-11-02",
     "2026-11-16",
-    "2026-11-23"
+    "2026-11-23",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-csomor/h10978579": {
@@ -156518,7 +156703,7 @@
    "area": "II. kerület",
    "first_seen": "2026-10-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-27",
@@ -156823,7 +157008,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-27",
@@ -156848,7 +157033,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-27",
@@ -157436,7 +157621,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-28",
@@ -157987,7 +158172,7 @@
    }
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10981854": {
-   "price": 1600.0,
+   "price": 1500.0,
    "rooms": "22",
    "m2": 705,
    "telek": 1868,
@@ -158003,6 +158188,10 @@
     [
      "2026-10-28",
      1600.0
+    ],
+    [
+     "2026-12-16",
+     1500.0
     ]
    ]
   },
@@ -158017,8 +158206,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10981620",
    "area": "II. kerület",
    "first_seen": "2026-10-28",
-   "last_seen": "2026-11-26",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-28",
@@ -158033,7 +158222,8 @@
     "2026-11-01",
     "2026-11-05",
     "2026-11-11",
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10980612": {
@@ -158539,7 +158729,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-28",
@@ -158892,7 +159082,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-10-28",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-10-28",
@@ -159744,7 +159934,7 @@
    }
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10982194": {
-   "price": 114.9,
+   "price": 109.9,
    "rooms": "3",
    "m2": 100,
    "telek": 350,
@@ -159760,8 +159950,20 @@
     [
      "2026-10-29",
      114.9
+    ],
+    [
+     "2026-12-16",
+     109.9
     ]
-   ]
+   ],
+   "detail": {
+    "condition": null,
+    "m2": 100,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10982183": {
    "price": 124.9,
@@ -160200,8 +160402,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h10972311",
    "area": "IV. kerület",
    "first_seen": "2026-10-29",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-10-29",
@@ -160214,14 +160416,15 @@
     "telek": null,
     "zartkert": false,
     "v": 2,
-    "fetched": "2026-10-29"
+    "fetched": "2026-12-16"
    },
    "relisted": [
     "2026-11-02",
     "2026-11-07",
     "2026-11-11",
     "2026-11-23",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h10983226": {
@@ -160475,10 +160678,10 @@
   "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10984903": {
    "price": 149.9,
    "rooms": "5",
-   "m2": 140,
+   "m2": 136,
    "telek": 588,
    "year": 2026,
-   "note": "ELADÓ ÚJ ÉPÍTÉSŰ CSALÁDI HÁZ VERESEGYHÁZON! Veresegyház kedvelt Harmatok",
+   "note": "ELADÓ ÚJ ÉPÍTÉSŰ, GARÁZSOS CSALÁDI HÁZ VERESEGYHÁZ KEDVELT RÉSZÉN – 4 HÁLÓSZOBA",
    "id": "h10984903",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h10984903",
    "area": "Veresegyház",
@@ -161098,8 +161301,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10983758",
    "area": "XV. kerület",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-01",
@@ -161108,7 +161311,8 @@
    ],
    "relisted": [
     "2026-11-23",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10984494": {
@@ -161142,8 +161346,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10984474",
    "area": "XV. kerület",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-01",
@@ -161151,7 +161355,8 @@
     ]
    ],
    "relisted": [
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10983769": {
@@ -161367,8 +161572,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10984468",
    "area": "XV. kerület",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-01",
@@ -161378,7 +161583,8 @@
    "relisted": [
     "2026-11-07",
     "2026-11-11",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10984458": {
@@ -161415,8 +161621,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10983789",
    "area": "XV. kerület",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-01",
@@ -161426,7 +161632,8 @@
    "relisted": [
     "2026-11-11",
     "2026-11-23",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10983772": {
@@ -161803,7 +162010,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-01",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-01",
@@ -161887,7 +162094,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-01",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-01",
@@ -162120,7 +162327,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-01",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-01",
@@ -162253,7 +162460,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-01",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-01",
@@ -163307,8 +163514,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10984262",
    "area": "XX. kerület",
    "first_seen": "2026-11-01",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-01",
@@ -163326,7 +163533,8 @@
    "relisted": [
     "2026-11-13",
     "2026-11-23",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h10980192": {
@@ -164559,7 +164767,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-11-05",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-05",
@@ -165648,7 +165856,7 @@
    }
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-x-kerulet/h10988127": {
-   "price": 56.9,
+   "price": 55.5,
    "rooms": "2",
    "m2": 52,
    "telek": 350,
@@ -165668,6 +165876,10 @@
     [
      "2026-11-11",
      56.9
+    ],
+    [
+     "2026-12-16",
+     55.5
     ]
    ],
    "detail": {
@@ -165732,7 +165944,7 @@
    }
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h10987994": {
-   "price": 94.0,
+   "price": 89.9,
    "rooms": "4",
    "m2": 125,
    "telek": 822,
@@ -165748,6 +165960,10 @@
     [
      "2026-11-05",
      94.0
+    ],
+    [
+     "2026-12-16",
+     89.9
     ]
    ],
    "detail": {
@@ -167875,7 +168091,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-07",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-07",
@@ -168015,8 +168231,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10984470",
    "area": "XVI. kerület",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-07",
@@ -168029,7 +168245,8 @@
    ],
    "relisted": [
     "2026-11-13",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10983790": {
@@ -168043,8 +168260,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10983790",
    "area": "XVI. kerület",
    "first_seen": "2026-11-07",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-07",
@@ -168058,7 +168275,8 @@
    "relisted": [
     "2026-11-13",
     "2026-11-23",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10983763": {
@@ -168792,7 +169010,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-11-07",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-07",
@@ -169529,8 +169747,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10995200",
    "area": "XVI. kerület",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-09",
@@ -169539,7 +169757,8 @@
    ],
    "relisted": [
     "2026-11-23",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10995198": {
@@ -169553,8 +169772,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10995198",
    "area": "XVI. kerület",
    "first_seen": "2026-11-09",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-09",
@@ -169562,7 +169781,8 @@
     ]
    ],
    "relisted": [
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h10994884": {
@@ -169669,7 +169889,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-09",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-09",
@@ -170992,7 +171212,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h10997657": {
-   "price": 89.9,
+   "price": 84.9,
    "rooms": "3",
    "m2": 137,
    "telek": 749,
@@ -171012,6 +171232,10 @@
     [
      "2026-12-04",
      89.9
+    ],
+    [
+     "2026-12-16",
+     84.9
     ]
    ],
    "detail": {
@@ -171091,7 +171315,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-11-11",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-11",
@@ -172540,7 +172764,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -172744,7 +172968,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -172780,7 +173004,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -172831,7 +173055,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -172875,7 +173099,7 @@
    "area": "III. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -172994,7 +173218,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -173014,7 +173238,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -173070,7 +173294,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -173090,7 +173314,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -173118,7 +173342,7 @@
    "area": "XI. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -173266,7 +173490,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -173290,7 +173514,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-11-13",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-13",
@@ -173521,7 +173745,7 @@
    "area": "Szentendre",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-16",
@@ -173648,7 +173872,7 @@
    "area": "Fót",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-16",
@@ -173680,7 +173904,7 @@
    "area": "Fót",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-16",
@@ -174040,7 +174264,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11002905": {
-   "price": 130.0,
+   "price": 115.0,
    "rooms": "4",
    "m2": 85,
    "telek": 664,
@@ -174056,6 +174280,10 @@
     [
      "2026-11-16",
      130.0
+    ],
+    [
+     "2026-12-16",
+     115.0
     ]
    ]
   },
@@ -174247,7 +174475,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-16",
@@ -174271,7 +174499,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-16",
@@ -174299,7 +174527,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-16",
@@ -174396,7 +174624,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11001655": {
-   "price": 349.0,
+   "price": 340.0,
    "rooms": "6",
    "m2": 300,
    "telek": 1067,
@@ -174412,6 +174640,10 @@
     [
      "2026-11-16",
      349.0
+    ],
+    [
+     "2026-12-16",
+     340.0
     ]
    ]
   },
@@ -174655,7 +174887,7 @@
    "area": "IV. kerület",
    "first_seen": "2026-11-16",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-16",
@@ -174789,8 +175021,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11000532",
    "area": "IV. kerület",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-16",
@@ -174800,6 +175032,9 @@
      "2026-11-27",
      265.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11000519": {
@@ -174896,8 +175131,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h10999768",
    "area": "IV. kerület",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-16",
@@ -174907,6 +175142,9 @@
      "2026-11-27",
      265.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h10999701": {
@@ -174976,8 +175214,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11001615",
    "area": "XIX. kerület",
    "first_seen": "2026-11-16",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-16",
@@ -174993,7 +175231,8 @@
     "fetched": "2026-11-16"
    },
    "relisted": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11000373": {
@@ -176622,7 +176861,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11001626": {
-   "price": 128.0,
+   "price": 125.0,
    "rooms": "3",
    "m2": 75,
    "telek": 705,
@@ -176632,13 +176871,20 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11001626",
    "area": "XV. kerület",
    "first_seen": "2026-11-23",
-   "last_seen": "2026-11-26",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-23",
      128.0
+    ],
+    [
+     "2026-12-16",
+     125.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h10658013": {
@@ -176745,7 +176991,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-23",
@@ -176799,7 +177045,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-11-24",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-24",
@@ -176918,7 +177164,7 @@
    "area": "Göd",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-27",
@@ -177122,7 +177368,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-27",
@@ -177312,13 +177558,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h11012502",
    "area": "Szentendre",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-08",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-27",
      159.9
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h11012371": {
@@ -177787,7 +178036,7 @@
    "area": "Csömör",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-27",
@@ -177955,7 +178204,7 @@
    "area": "XIV. kerület",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-27",
@@ -177995,7 +178244,7 @@
    "area": "XIV. kerület",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-27",
@@ -178175,7 +178424,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-27",
@@ -180779,7 +181028,7 @@
    "area": "IV. kerület",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-27",
@@ -180967,8 +181216,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11009416",
    "area": "XIX. kerület",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-27",
@@ -180982,7 +181231,10 @@
     "zartkert": false,
     "v": 2,
     "fetched": "2026-11-27"
-   }
+   },
+   "relisted": [
+    "2026-12-16"
+   ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11005823": {
    "price": 65.0,
@@ -181138,8 +181390,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11013545",
    "area": "XX. kerület",
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-03",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-11-27",
@@ -181153,7 +181405,10 @@
     "zartkert": false,
     "v": 2,
     "fetched": "2026-11-27"
-   }
+   },
+   "relisted": [
+    "2026-12-16"
+   ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11012763": {
    "price": 109.99,
@@ -181387,7 +181642,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-11-27",
@@ -182137,13 +182392,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-csomor/h11008428",
    "area": "Csömör",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-04",
      370.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xiv-kerulet/h11017099": {
@@ -182813,7 +183071,7 @@
    "area": "II. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -182836,7 +183094,7 @@
    "area": "II. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -183135,7 +183393,7 @@
    "area": "XII. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -183238,7 +183496,7 @@
    "area": "III. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -183318,7 +183576,7 @@
    "area": "III. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -183341,7 +183599,7 @@
    "area": "III. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -183392,7 +183650,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -183699,7 +183957,7 @@
    "area": "IV. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -183752,13 +184010,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11020176",
    "area": "IV. kerület",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-04",
      175.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11020173": {
@@ -183813,7 +184074,7 @@
    "area": "IV. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -183835,13 +184096,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11020157",
    "area": "IV. kerület",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-04",
      330.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11020153": {
@@ -184063,7 +184327,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -184146,7 +184410,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -184230,7 +184494,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-04",
@@ -184341,13 +184605,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11017984",
    "area": "XX. kerület",
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-04",
      119.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11017717": {
@@ -185405,13 +185672,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11019520",
    "area": "XV. kerület",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-09",
      179.9
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11018634": {
@@ -185425,17 +185695,20 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11018634",
    "area": "XV. kerület",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-09",
      179.9
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11026383": {
-   "price": 370.0,
+   "price": 369.0,
    "rooms": "7",
    "m2": 286,
    "telek": 1078,
@@ -185445,17 +185718,24 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11026383",
    "area": "XVI. kerület",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-09",
      370.0
+    ],
+    [
+     "2026-12-16",
+     369.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11025723": {
-   "price": 370.0,
+   "price": 369.0,
    "rooms": "7",
    "m2": 286,
    "telek": 1078,
@@ -185465,13 +185745,20 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11025723",
    "area": "XVI. kerület",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-09",
      370.0
+    ],
+    [
+     "2026-12-16",
+     369.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11025241": {
@@ -185499,7 +185786,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11025236": {
-   "price": 370.0,
+   "price": 369.0,
    "rooms": "7",
    "m2": 286,
    "telek": 1078,
@@ -185515,6 +185802,10 @@
     [
      "2026-12-09",
      370.0
+    ],
+    [
+     "2026-12-16",
+     369.0
     ]
    ]
   },
@@ -185694,7 +185985,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
@@ -186821,13 +187112,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11010515",
    "area": "II. kerület",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-09",
      1164.494
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xii-kerulet/h11025784": {
@@ -187465,8 +187759,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11021270",
    "area": "IV. kerület",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-09",
@@ -187480,7 +187774,10 @@
     "zartkert": false,
     "v": 2,
     "fetched": "2026-12-09"
-   }
+   },
+   "relisted": [
+    "2026-12-16"
+   ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11021512": {
    "price": 109.9,
@@ -187494,7 +187791,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
@@ -187570,7 +187867,7 @@
    "area": "XIX. kerület",
    "first_seen": "2026-12-09",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-09",
@@ -187637,8 +187934,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11016683",
    "area": "XIX. kerület",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-09",
@@ -187652,7 +187949,10 @@
     "zartkert": false,
     "v": 2,
     "fetched": "2026-12-09"
-   }
+   },
+   "relisted": [
+    "2026-12-16"
+   ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11016283": {
    "price": 89.9,
@@ -187777,8 +188077,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11025087",
    "area": "XX. kerület",
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-09",
@@ -187792,7 +188092,10 @@
     "zartkert": false,
     "v": 2,
     "fetched": "2026-12-09"
-   }
+   },
+   "relisted": [
+    "2026-12-16"
+   ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11024431": {
    "price": 92.0,
@@ -187989,10 +188292,10 @@
   "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h11026990": {
    "price": 149.9,
    "rooms": "5",
-   "m2": 117,
+   "m2": 138,
    "telek": 588,
    "year": 2027,
-   "note": "Veresegyház kedvelt részén eladásra kínálunk egy kiváló elosztású, nettó 117 nm-es, új",
+   "note": "Veresegyház kedvelt részén eladásra kínálunk egy kiváló elosztású, nettó 122 nm-es (+",
    "id": "h11026990",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h11026990",
    "area": "Veresegyház",
@@ -188038,7 +188341,7 @@
    "area": "Veresegyház",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-10",
@@ -188161,13 +188464,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xiv-kerulet/h11016505",
    "area": "XIV. kerület",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-10",
      439.9
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xiv-kerulet/h11008391": {
@@ -188427,7 +188733,7 @@
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11027041": {
-   "price": 370.0,
+   "price": 369.0,
    "rooms": "7",
    "m2": 286,
    "telek": 1078,
@@ -188443,6 +188749,10 @@
     [
      "2026-12-10",
      370.0
+    ],
+    [
+     "2026-12-16",
+     369.0
     ]
    ]
   },
@@ -188525,13 +188835,16 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11021177",
    "area": "II. kerület",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-10",
      495.0
     ]
+   ],
+   "relisted": [
+    "2026-12-16"
    ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11016142": {
@@ -188706,7 +189019,7 @@
    "area": "III. kerület",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-10",
@@ -188909,8 +189222,8 @@
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11027611",
    "area": "XX. kerület",
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-13",
-   "active": false,
+   "last_seen": "2026-12-16",
+   "active": true,
    "price_history": [
     [
      "2026-12-10",
@@ -188924,7 +189237,10 @@
     "zartkert": false,
     "v": 2,
     "fetched": "2026-12-10"
-   }
+   },
+   "relisted": [
+    "2026-12-16"
+   ]
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11023105": {
    "price": 104.9,
@@ -188966,7 +189282,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-12-10",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-10",
@@ -189174,9 +189490,9 @@
    "price": 65.0,
    "rooms": "2",
    "m2": 64,
-   "telek": 380,
+   "telek": 312,
    "year": null,
-   "note": "Szentendrén eladó egy 64 m²-es családi ház, amely a 380 m²-es telekkel és a 40 m2 alsó",
+   "note": "Kis telken garzon családiház Szentendre üdülőövezetében ELADÓ Szentendrén eladó egy 64",
    "id": "h11030316",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h11030316",
    "area": "Szentendre",
@@ -189270,7 +189586,7 @@
    "area": "Szentendre",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -189570,7 +189886,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -189590,7 +189906,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -189618,7 +189934,7 @@
    "area": "XV. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -189738,7 +190054,7 @@
    "area": "XVI. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -189926,7 +190242,7 @@
    "area": "II. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -189946,7 +190262,7 @@
    "area": "II. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -189966,7 +190282,7 @@
    "area": "II. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -190348,7 +190664,7 @@
    "m2": 144,
    "telek": 300,
    "year": 2000,
-   "note": "Csillaghegy Duna felőli oldalán, egy csendes utcában ELADÓ egy 145 négyzetméteres kétszintes",
+   "note": "Csillaghegy Duna felőli oldalán, egy csendes utcában eladó egy 145 négyzetméteres , két",
    "id": "h11027913",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11027913",
    "area": "III. kerület",
@@ -190482,7 +190798,7 @@
    "area": "XXI. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -190527,7 +190843,7 @@
    }
   },
   "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11028862": {
-   "price": 140.0,
+   "price": 139.0,
    "rooms": "3+1",
    "m2": 140,
    "telek": 520,
@@ -190543,6 +190859,10 @@
     [
      "2026-12-14",
      140.0
+    ],
+    [
+     "2026-12-16",
+     139.0
     ]
    ]
   },
@@ -190611,7 +190931,7 @@
    "rooms": "4",
    "m2": 118,
    "telek": 260,
-   "year": 1970,
+   "year": 1986,
    "note": "Egy ház, amelyben ott rejlik egy új otthon lehetősége! Pesterzsébet kertvárosias, családi",
    "id": "h11029646",
    "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11029646",
@@ -190666,7 +190986,7 @@
    "area": "XX. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
@@ -190806,111 +191126,848 @@
    "area": "XX. kerület",
    "first_seen": "2026-12-14",
    "last_seen": "2026-12-16",
-   "active": true,
+   "active": false,
    "price_history": [
     [
      "2026-12-14",
      209.5
     ]
    ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h11032971": {
+   "price": 119.0,
+   "rooms": "5",
+   "m2": 99,
+   "telek": 418,
+   "year": 1996,
+   "note": "Eladó felújított családi ház Veresegyház Tópart városrészén! Veresegyház közkedvelt",
+   "id": "h11032971",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h11032971",
+   "area": "Veresegyház",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     119.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h11031028": {
+   "price": 138.0,
+   "rooms": "4",
+   "m2": 106,
+   "telek": 598,
+   "year": null,
+   "note": "Modern, új építésű családi ház Veresegyházon – kiváló műszaki tartalommal, 600 nm-es",
+   "id": "h11031028",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h11031028",
+   "area": "Veresegyház",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     138.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h11030663": {
+   "price": 149.99,
+   "rooms": "5",
+   "m2": 127,
+   "telek": 819,
+   "year": 2027,
+   "note": "ELADÓ ÚJ ÉPÍTÉSŰ, GARÁZSOS CSALÁDI – nettó 119 NM, 5 SZOBA, 819 NM-ES TELEK! KIVÉTELES",
+   "id": "h11030663",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-veresegyhaz/h11030663",
+   "area": "Veresegyház",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     149.99
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-pomaz/h11032994": {
+   "price": 69.9,
+   "rooms": "2",
+   "m2": 80,
+   "telek": 756,
+   "year": 1974,
+   "note": "Pomáz egyik legkedveltebb részén, HÉV-közelben, 756 m²-es önálló telken családi ház",
+   "id": "h11032994",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-pomaz/h11032994",
+   "area": "Pomáz",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     69.9
+    ]
+   ],
+   "detail": {
+    "condition": null,
+    "m2": 80,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10951513": {
+   "price": 129.0,
+   "rooms": "10",
+   "m2": 288,
+   "telek": 1332,
+   "year": 1988,
+   "note": "SZENTENDRÉN 288 M²-ES, 8 SZOBÁS INGATLAN 1332 M²-ES TELKEN – KIVÁLÓ BEFEKTETÉSI",
+   "id": "h10951513",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-szentendre/h10951513",
+   "area": "Szentendre",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     129.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xiv-kerulet/h11023567": {
+   "price": 116.0,
+   "rooms": "3",
+   "m2": 100,
+   "telek": 283,
+   "year": 1965,
+   "note": "XIV. kerület, Kiszugló csendes részén, a Lőcsei utcában eladó egy 283 m²-es telken álló",
+   "id": "h11023567",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xiv-kerulet/h11023567",
+   "area": "XIV. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     116.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11033092": {
+   "price": 155.5,
+   "rooms": "3",
+   "m2": 87,
+   "telek": 438,
+   "year": null,
+   "note": "A XV. KERÜLETBEN, PESTÚJHELYEN, CSENDES, CSALÁDI HÁZAS RÉSZEN, ÚJ ÉPÍTÉSŰ, FÖLDSZINTES",
+   "id": "h11033092",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11033092",
+   "area": "XV. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     155.5
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11030724": {
+   "price": 199.0,
+   "rooms": "4",
+   "m2": 236,
+   "telek": 423,
+   "year": 2020,
+   "note": "MODERN, 2020-BAN ÉPÜLT, 236 M²-ES CSALÁDI HÁZ VÁLLALKOZÁSI LEHETŐSÉGGEL – BUDAPEST XV.",
+   "id": "h11030724",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11030724",
+   "area": "XV. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     199.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11016141": {
+   "price": 149.999,
+   "rooms": "7+1",
+   "m2": 400,
+   "telek": 431,
+   "year": 1999,
+   "note": "Összeköltözők és befektetők figyelmébe: Kivételes adottságú családi ház a XV.",
+   "id": "h11016141",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11016141",
+   "area": "XV. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     149.999
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11015984": {
+   "price": 149.999,
+   "rooms": "7+1",
+   "m2": 400,
+   "telek": 431,
+   "year": 1999,
+   "note": "Összeköltözők és befektetők figyelmébe: Kivételes adottságú családi ház a XV.",
+   "id": "h11015984",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xv-kerulet/h11015984",
+   "area": "XV. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     149.999
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11033121": {
+   "price": 195.0,
+   "rooms": "6",
+   "m2": 250,
+   "telek": 627,
+   "year": 1996,
+   "note": "KÉTGENERÁCIÓS CSALÁDI HÁZ ELADÓ BUDAPEST XVI. KERÜLETÉBEN – 250 m², 6 SZOBA",
+   "id": "h11033121",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11033121",
+   "area": "XVI. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     195.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11032591": {
+   "price": 129.5,
+   "rooms": "5",
+   "m2": 148,
+   "telek": 473,
+   "year": 1960,
+   "note": "Mátyásföldön, csendes kertvárosi környezetben önálló családi ház eladó! Megvételre",
+   "id": "h11032591",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11032591",
+   "area": "XVI. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     129.5
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11030706": {
+   "price": 253.5,
+   "rooms": "5",
+   "m2": 163,
+   "telek": 1075,
+   "year": 2026,
+   "note": "Budapest XVI. kerületében, Rákosszentmihály csendes, kertvárosi részén eladó egy 163,74 m²",
+   "id": "h11030706",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11030706",
+   "area": "XVI. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     253.5
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11030705": {
+   "price": 94.5,
+   "rooms": "2+1",
+   "m2": 80,
+   "telek": 432,
+   "year": 1949,
+   "note": "RÁKOSSZENTMIHÁLYON, ELADÓ EGY 80 M²-ES, KÖRBEJÁRHATÓ CSALÁDI HÁZ, 432 M²-ES SAROKTELKEN",
+   "id": "h11030705",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xvi-kerulet/h11030705",
+   "area": "XVI. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     94.5
+    ]
+   ],
+   "detail": {
+    "condition": "Felújítandó",
+    "m2": 80,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11032108": {
+   "price": 495.0,
+   "rooms": "5",
+   "m2": 240,
+   "telek": 720,
+   "year": 2021,
+   "note": "Modern Otthon Panorámás tetőterasszal II. kerület legszebb részén Budapest II/A, az Előd",
+   "id": "h11032108",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11032108",
+   "area": "II. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     495.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11032619": {
+   "price": 699.0,
+   "rooms": "7",
+   "m2": 506,
+   "telek": 789,
+   "year": 1981,
+   "note": "TÖRÖKVÉSZ EGY HÁZ, AMELYBEN TÖBBFÉLE JÖVŐ IS ELKÉPZELHETŐ Budapest II. kerületének",
+   "id": "h11032619",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11032619",
+   "area": "II. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     699.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11032749": {
+   "price": 170.0,
+   "rooms": "3+1",
+   "m2": 92,
+   "telek": 968,
+   "year": 1940,
+   "note": "Budapest egyik legszebb részén Adyligeten 968 nm-es parkosított telken lévő 92,5 nm-es régi",
+   "id": "h11032749",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11032749",
+   "area": "II. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     170.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11031854": {
+   "price": 336.6,
+   "rooms": "2",
+   "m2": 187,
+   "telek": 2335,
+   "year": 2000,
+   "note": "Exkluzív, teljesen bútorozott prémium otthon saját kerttel Budapest II. kerületének",
+   "id": "h11031854",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11031854",
+   "area": "II. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     336.6
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11031851": {
+   "price": 299.0,
+   "rooms": "6",
+   "m2": 220,
+   "telek": 747,
+   "year": 2005,
+   "note": "Eladó kétgenerációs családi ház fogorvosi rendelővel a II. kerületben!!! Budapest prémium",
+   "id": "h11031851",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11031851",
+   "area": "II. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     299.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11031331": {
+   "price": 499.99,
+   "rooms": "6",
+   "m2": 366,
+   "telek": 990,
+   "year": 2000,
+   "note": "Budai álomotthon, amire mindenki vágyik! 366 nm-nyi tiszta elegancia, 6 szoba, saját jakuzzi és",
+   "id": "h11031331",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11031331",
+   "area": "II. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     499.99
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11016107": {
+   "price": 759.9,
+   "rooms": "10",
+   "m2": 550,
+   "telek": 3422,
+   "year": 1999,
+   "note": "Tekintse meg 3D webséta linkünket, hogy lássa ajánlatunkat!Panorámás telken, kis forgalmú",
+   "id": "h11016107",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-ii-kerulet/h11016107",
+   "area": "II. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     759.9
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11031188": {
+   "price": 230.0,
+   "rooms": "6",
+   "m2": 190,
+   "telek": 685,
+   "year": 1970,
+   "note": "Bp.III.ker. CSILLAGHEGY TÁGAS CSALÁDI HÁZ, SOK LEHETŐSÉGGEL Óbuda egyik kedvelt kertvárosi",
+   "id": "h11031188",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11031188",
+   "area": "III. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     230.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11030823": {
+   "price": 230.0,
+   "rooms": "6",
+   "m2": 190,
+   "telek": 685,
+   "year": 1970,
+   "note": "Bp.III.ker. CSILLAGHEGY TÁGAS CSALÁDI HÁZ, SOK LEHETŐSÉGGEL Óbuda egyik kedvelt kertvárosi",
+   "id": "h11030823",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11030823",
+   "area": "III. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     230.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11031202": {
+   "price": 210.0,
+   "rooms": "5",
+   "m2": 212,
+   "telek": 809,
+   "year": 1990,
+   "note": "Békásmegyer, Ófaluban 2 generációs ház eladó Csendes mellékutcában keresi új",
+   "id": "h11031202",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11031202",
+   "area": "III. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     210.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11030825": {
+   "price": 210.0,
+   "rooms": "5",
+   "m2": 212,
+   "telek": 809,
+   "year": 1990,
+   "note": "Békásmegyer, Ófaluban 2 generációs ház eladó Csendes mellékutcában keresi új",
+   "id": "h11030825",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11030825",
+   "area": "III. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     210.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11032368": {
+   "price": 189.0,
+   "rooms": "8",
+   "m2": 200,
+   "telek": 550,
+   "year": null,
+   "note": "Eladó CSILLAGHEGYEN egy 8 szobás,200 nm, 2-lakásos CSALÁDI HÁZ garázzsal 550 nm telken",
+   "id": "h11032368",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iii-kerulet/h11032368",
+   "area": "III. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     189.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h11032196": {
+   "price": 357.0,
+   "rooms": "10",
+   "m2": 347,
+   "telek": 971,
+   "year": 2016,
+   "note": "EGYÜTT, MÉGIS KÜLÖN – NAGYVONALÚ TEREK, FÜGGETLENSÉG ÉS SOKOLDALÚ HASZNOSÍTÁSI",
+   "id": "h11032196",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h11032196",
+   "area": "XXI. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     357.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h11031881": {
+   "price": 85.94,
+   "rooms": "2",
+   "m2": 76,
+   "telek": 180,
+   "year": 1958,
+   "note": "Csepel-Kertvárosban csendes és nyugodt helyen, eladó egy nagyon jó állapotban lévő nettó 76",
+   "id": "h11031881",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xxi-kerulet/h11031881",
+   "area": "XXI. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     85.94
+    ]
+   ],
+   "detail": {
+    "condition": "Felújított",
+    "m2": 76,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xi-kerulet/h11032641": {
+   "price": 850.0,
+   "rooms": "11",
+   "m2": 480,
+   "telek": 1765,
+   "year": 1980,
+   "note": "ELADÓ, JELENLEG MAGÁNKLINIKAKÉNT MŰKÖDŐ, 500 M²-ES KÉTSZINTES CSALÁDI HÁZ NAGY MÉRETŰ",
+   "id": "h11032641",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xi-kerulet/h11032641",
+   "area": "XI. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     850.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xi-kerulet/h11030757": {
+   "price": 199.9,
+   "rooms": "6",
+   "m2": 170,
+   "telek": 284,
+   "year": 1965,
+   "note": "Budapest XI. kerületében, Kelenföld egyik jól megközelíthető részén, a Pajkos utcában",
+   "id": "h11030757",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xi-kerulet/h11030757",
+   "area": "XI. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     199.9
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11031088": {
+   "price": 148.0,
+   "rooms": "3",
+   "m2": 160,
+   "telek": 323,
+   "year": 1970,
+   "note": "KERTVÁROSI NYUGALOM BUDAPESTEN – ÖNÁLLÓ CSALÁDI HÁZ ÚJPESTEN Saját kert, nagy fedett",
+   "id": "h11031088",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11031088",
+   "area": "IV. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     148.0
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11030710": {
+   "price": 164.9,
+   "rooms": "5+1",
+   "m2": 162,
+   "telek": 356,
+   "year": 1950,
+   "note": "Csendes, kertvárosi környezetben kínálunk megvételre egy nettó 162 nm-es, kétgenerációs",
+   "id": "h11030710",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11030710",
+   "area": "IV. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     164.9
+    ]
+   ]
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11030707": {
+   "price": 92.9,
+   "rooms": "3",
+   "m2": 82,
+   "telek": 180,
+   "year": 1950,
+   "note": "Csendes, kertvárosi környezetben, kétlakásos udvarban kínálunk megvételre egy 82 nm-es",
+   "id": "h11030707",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-iv-kerulet/h11030707",
+   "area": "IV. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     92.9
+    ]
+   ],
+   "detail": {
+    "condition": null,
+    "m2": 82,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11032972": {
+   "price": 79.9,
+   "rooms": "4",
+   "m2": 92,
+   "telek": 340,
+   "year": 2008,
+   "note": "ELADÓ ÖNÁLLÓ CSALÁDI HÁZ KISPESTEN SAROKTELKEN, KIVÁLÓ ELHELYEZKEDÉSSEL! Lakhatásra",
+   "id": "h11032972",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11032972",
+   "area": "XIX. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     79.9
+    ]
+   ],
+   "detail": {
+    "condition": null,
+    "m2": 92,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11032810": {
+   "price": 79.9,
+   "rooms": "4",
+   "m2": 92,
+   "telek": 340,
+   "year": 2008,
+   "note": "ELADÓ ÖNÁLLÓ CSALÁDI HÁZ KISPESTEN SAROKTELKEN, KIVÁLÓ ELHELYEZKEDÉSSEL!Lakhatásra",
+   "id": "h11032810",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11032810",
+   "area": "XIX. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     79.9
+    ]
+   ],
+   "detail": {
+    "condition": null,
+    "m2": 92,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11032707": {
+   "price": 79.9,
+   "rooms": "4",
+   "m2": 92,
+   "telek": 340,
+   "year": 2008,
+   "note": "ELADÓ ÖNÁLLÓ CSALÁDI HÁZ KISPESTEN SAROKTELKEN, KIVÁLÓ ELHELYEZKEDÉSSEL! Lakhatásra",
+   "id": "h11032707",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11032707",
+   "area": "XIX. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     79.9
+    ]
+   ],
+   "detail": {
+    "condition": null,
+    "m2": 92,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11032706": {
+   "price": 79.9,
+   "rooms": "4",
+   "m2": 92,
+   "telek": 340,
+   "year": 2008,
+   "note": "ELADÓ ÖNÁLLÓ CSALÁDI HÁZ KISPESTEN SAROKTELKEN, KIVÁLÓ ELHELYEZKEDÉSSEL!Lakhatásra",
+   "id": "h11032706",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xix-kerulet/h11032706",
+   "area": "XIX. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     79.9
+    ]
+   ],
+   "detail": {
+    "condition": null,
+    "m2": 92,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
+  },
+  "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11031776": {
+   "price": 49.0,
+   "rooms": "1",
+   "m2": 34,
+   "telek": 134,
+   "year": 1960,
+   "note": "ELADÓ SAJÁT KERTTEL ÉS GÉPKOCSIBEÁLLÓVAL RENDELKEZŐ HÁZ PESTERZSÉBETEN! Budapest XX.",
+   "id": "h11031776",
+   "url": "https://koltozzbe.hu/elado-csaladi_haz-budapest-xx-kerulet/h11031776",
+   "area": "XX. kerület",
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "active": true,
+   "price_history": [
+    [
+     "2026-12-16",
+     49.0
+    ]
+   ],
+   "detail": {
+    "condition": "Felújítandó",
+    "m2": 34,
+    "telek": null,
+    "zartkert": false,
+    "v": 2,
+    "fetched": "2026-12-16"
+   }
   }
  },
  "runs": [
-  {
-   "date": "2026-11-07",
-   "report": {
-    "Göd": {
-     "pages": 8,
-     "failed": [],
-     "cards": 154
-    },
-    "Veresegyház": {
-     "pages": 10,
-     "failed": [],
-     "cards": 199
-    },
-    "Pomáz": {
-     "pages": 5,
-     "failed": [],
-     "cards": 97
-    },
-    "Szentendre": {
-     "pages": 17,
-     "failed": [],
-     "cards": 322
-    },
-    "Fót": {
-     "pages": 12,
-     "failed": [],
-     "cards": 221
-    },
-    "Csömör": {
-     "pages": 7,
-     "failed": [],
-     "cards": 122
-    },
-    "XIV. kerület": {
-     "pages": 6,
-     "failed": [],
-     "cards": 116
-    },
-    "XV. kerület": {
-     "pages": 15,
-     "failed": [],
-     "cards": 290
-    },
-    "XVI. kerület": {
-     "pages": 32,
-     "failed": [],
-     "cards": 635
-    },
-    "II. kerület": {
-     "pages": 21,
-     "failed": [],
-     "cards": 416
-    },
-    "XII. kerület": {
-     "pages": 6,
-     "failed": [],
-     "cards": 108
-    },
-    "III. kerület": {
-     "pages": 16,
-     "failed": [],
-     "cards": 310
-    },
-    "X. kerület": {
-     "pages": 5,
-     "failed": [],
-     "cards": 96
-    },
-    "XXI. kerület": {
-     "pages": 13,
-     "failed": [],
-     "cards": 242
-    },
-    "XI. kerület": {
-     "pages": 7,
-     "failed": [],
-     "cards": 131
-    },
-    "IV. kerület": {
-     "pages": 6,
-     "failed": [],
-     "cards": 108
-    },
-    "XIX. kerület": {
-     "pages": 13,
-     "failed": [],
-     "cards": 245
-    },
-    "XX. kerület": {
-     "pages": 26,
-     "failed": [],
-     "cards": 520
-    }
-   }
-  },
   {
    "date": "2026-11-08",
    "report": {
@@ -196513,6 +197570,101 @@
      "pages": 24,
      "failed": [],
      "cards": 470
+    }
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "report": {
+    "Göd": {
+     "pages": 6,
+     "failed": [],
+     "cards": 117
+    },
+    "Veresegyház": {
+     "pages": 9,
+     "failed": [],
+     "cards": 165
+    },
+    "Pomáz": {
+     "pages": 5,
+     "failed": [],
+     "cards": 94
+    },
+    "Szentendre": {
+     "pages": 16,
+     "failed": [],
+     "cards": 301
+    },
+    "Fót": {
+     "pages": 11,
+     "failed": [],
+     "cards": 202
+    },
+    "Csömör": {
+     "pages": 7,
+     "failed": [],
+     "cards": 136
+    },
+    "XIV. kerület": {
+     "pages": 7,
+     "failed": [],
+     "cards": 121
+    },
+    "XV. kerület": {
+     "pages": 15,
+     "failed": [],
+     "cards": 297
+    },
+    "XVI. kerület": {
+     "pages": 31,
+     "failed": [],
+     "cards": 618
+    },
+    "II. kerület": {
+     "pages": 23,
+     "failed": [],
+     "cards": 460
+    },
+    "XII. kerület": {
+     "pages": 5,
+     "failed": [],
+     "cards": 93
+    },
+    "III. kerület": {
+     "pages": 17,
+     "failed": [],
+     "cards": 331
+    },
+    "X. kerület": {
+     "pages": 5,
+     "failed": [],
+     "cards": 85
+    },
+    "XXI. kerület": {
+     "pages": 11,
+     "failed": [],
+     "cards": 213
+    },
+    "XI. kerület": {
+     "pages": 7,
+     "failed": [],
+     "cards": 124
+    },
+    "IV. kerület": {
+     "pages": 7,
+     "failed": [],
+     "cards": 137
+    },
+    "XIX. kerület": {
+     "pages": 11,
+     "failed": [],
+     "cards": 203
+    },
+    "XX. kerület": {
+     "pages": 23,
+     "failed": [],
+     "cards": 445
     }
    }
   }
